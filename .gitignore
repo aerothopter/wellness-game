@@ -144,3 +144,4 @@ RulesTests/obj/
 # Android signing
 *.jks
 *.keystore
+!RulesTests/RulesTests.csproj
